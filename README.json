@@ -73,7 +73,7 @@
                 "open_issues": 5,
                 "owner": "dbohdan",
                 "repo": "classless-css",
-                "stars": 2395,
+                "stars": 2393,
                 "topics": [
                   "classless",
                   "classless-css",
@@ -100,7 +100,7 @@
                 "open_issues": 0,
                 "owner": "davidrzs",
                 "repo": "latexcss",
-                "stars": 178,
+                "stars": 177,
                 "topics": [
                   "classless-theme",
                   "css",
@@ -151,7 +151,7 @@
                     "open_issues": 19,
                     "owner": "oxalorg",
                     "repo": "sakura",
-                    "stars": 4392,
+                    "stars": 4391,
                     "topics": [
                       "classless",
                       "classless-theme",
@@ -181,7 +181,7 @@
                     "open_issues": 37,
                     "owner": "xz",
                     "repo": "new.css",
-                    "stars": 4048,
+                    "stars": 4046,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -228,7 +228,7 @@
                     "open_issues": 7,
                     "owner": "susam",
                     "repo": "spcss",
-                    "stars": 970,
+                    "stars": 969,
                     "topics": [
                       "boilerplate",
                       "css",
@@ -255,7 +255,7 @@
                     "open_issues": 0,
                     "owner": "codazoda",
                     "repo": "neatcss",
-                    "stars": 735,
+                    "stars": 734,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -341,7 +341,7 @@
                     "open_issues": 5,
                     "owner": "dbohdan",
                     "repo": "classless-css",
-                    "stars": 2395,
+                    "stars": 2393,
                     "topics": [
                       "classless",
                       "classless-css",
@@ -368,7 +368,7 @@
                     "open_issues": 15,
                     "owner": "dohliam",
                     "repo": "dropin-minimal-css",
-                    "stars": 1835,
+                    "stars": 1834,
                     "topics": [
                       "classless",
                       "classless-css",
@@ -433,7 +433,7 @@
                 "open_issues": 3,
                 "owner": "webtui",
                 "repo": "webtui",
-                "stars": 2491,
+                "stars": 2492,
                 "topics": [
                   "astro",
                   "css",
@@ -577,7 +577,7 @@
                     "open_issues": 44,
                     "owner": "jdan",
                     "repo": "98.css",
-                    "stars": 11647,
+                    "stars": 11648,
                     "topics": [
                       "css",
                       "design-system",
@@ -628,7 +628,7 @@
                     "open_issues": 24,
                     "owner": "botoxparty",
                     "repo": "XP.css",
-                    "stars": 3161,
+                    "stars": 3162,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -685,7 +685,7 @@
                 "open_issues": 37,
                 "owner": "jensimmons",
                 "repo": "cssremedy",
-                "stars": 2222,
+                "stars": 2223,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:20.685Z"
@@ -899,7 +899,7 @@
                     "open_issues": 22,
                     "owner": "csstools",
                     "repo": "sanitize.css",
-                    "stars": 5311,
+                    "stars": 5312,
                     "topics": [
                       "css",
                       "normalization",
@@ -939,7 +939,7 @@
                         "open_issues": 430,
                         "owner": "tonsky",
                         "repo": "FiraCode",
-                        "stars": 82221,
+                        "stars": 82220,
                         "topics": [
                           "font",
                           "ligatures",
@@ -962,7 +962,7 @@
                 "open_issues": 21,
                 "owner": "swyxio",
                 "repo": "spark-joy",
-                "stars": 9776,
+                "stars": 9774,
                 "topics": [
                   "awesome-list",
                   "css",
@@ -1030,10 +1030,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-19T04:27:23Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "meodai",
                 "repo": "color-names",
-                "stars": 3117,
+                "stars": 3118,
                 "topics": [
                   "color",
                   "colors",
@@ -1076,7 +1076,7 @@
                     "open_issues": 6,
                     "owner": "d3",
                     "repo": "d3-scale-chromatic",
-                    "stars": 817,
+                    "stars": 818,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -1114,7 +1114,7 @@
                     "open_issues": 18,
                     "owner": "bansal",
                     "repo": "pattern.css",
-                    "stars": 3922,
+                    "stars": 3923,
                     "topics": [
                       "bootstrap",
                       "css",
@@ -1226,7 +1226,7 @@
                         "open_issues": 2,
                         "owner": "nadermx",
                         "repo": "backgroundremover",
-                        "stars": 8198,
+                        "stars": 8199,
                         "topics": [
                           "ai",
                           "background-removal",
@@ -1278,7 +1278,7 @@
                 "open_issues": 3,
                 "owner": "joshbuchea",
                 "repo": "HEAD",
-                "stars": 30271,
+                "stars": 30270,
                 "topics": [
                   "favicon",
                   "frontend-development",
@@ -1320,7 +1320,7 @@
                     "open_issues": 35,
                     "owner": "edent",
                     "repo": "SuperTinyIcons",
-                    "stars": 15447,
+                    "stars": 15448,
                     "topics": [
                       "hacktoberfest",
                       "logo",
@@ -1348,7 +1348,7 @@
                     "open_issues": 220,
                     "owner": "microsoft",
                     "repo": "fluentui-system-icons",
-                    "stars": 11017,
+                    "stars": 11020,
                     "topics": [
                       "android",
                       "design",
@@ -1377,7 +1377,7 @@
                     "open_issues": 604,
                     "owner": "Remix-Design",
                     "repo": "RemixIcon",
-                    "stars": 8475,
+                    "stars": 8476,
                     "topics": [
                       "icon",
                       "icon-font",
@@ -1483,7 +1483,7 @@
                         "open_issues": 24,
                         "owner": "iconify",
                         "repo": "iconify",
-                        "stars": 6422,
+                        "stars": 6424,
                         "topics": [
                           "emoji",
                           "glyph-fonts",
@@ -1518,7 +1518,7 @@
                         "open_issues": 799,
                         "owner": "bytedance",
                         "repo": "IconPark",
-                        "stars": 9031,
+                        "stars": 9030,
                         "topics": [
                           "fill",
                           "icon",
@@ -1551,7 +1551,7 @@
                         "open_issues": 13,
                         "owner": "elizabetdev",
                         "repo": "react-kawaii",
-                        "stars": 2959,
+                        "stars": 2960,
                         "topics": [
                           "components",
                           "cute",
@@ -1580,7 +1580,7 @@
                         "language": "TypeScript",
                         "license": "MIT",
                         "last_commit": "2026-11-14T03:07:03Z",
-                        "open_issues": 2,
+                        "open_issues": 3,
                         "owner": "useAnimations",
                         "repo": "react-useanimations",
                         "stars": 1294,
@@ -1749,11 +1749,11 @@
                     "id": 533087958,
                     "language": "Go",
                     "license": "MPL-2.0",
-                    "last_commit": "2026-11-28T04:18:57Z",
-                    "open_issues": 364,
+                    "last_commit": "2026-11-29T04:09:46Z",
+                    "open_issues": 366,
                     "owner": "d2lang",
                     "repo": "d2",
-                    "stars": 25983,
+                    "stars": 25990,
                     "topics": [
                       "developer-tools",
                       "diagramming",
@@ -2029,10 +2029,10 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-11-27T02:47:56Z",
-                    "open_issues": 191,
+                    "open_issues": 192,
                     "owner": "slidevjs",
                     "repo": "slidev",
-                    "stars": 49663,
+                    "stars": 49667,
                     "topics": [
                       "markdown",
                       "presentation",
@@ -2060,7 +2060,7 @@
                     "open_issues": 79,
                     "owner": "maaslalani",
                     "repo": "slides",
-                    "stars": 11716,
+                    "stars": 11715,
                     "topics": [
                       "markdown",
                       "presentation",
@@ -2083,7 +2083,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2024-04-02T20:22:15Z",
-                    "open_issues": 38,
+                    "open_issues": 39,
                     "owner": "d0c-s4vage",
                     "repo": "lookatme",
                     "stars": 2334,
@@ -2188,7 +2188,7 @@
                     "open_issues": 149,
                     "owner": "neutraltone",
                     "repo": "awesome-stock-resources",
-                    "stars": 14890,
+                    "stars": 14893,
                     "topics": [
                       "awesome",
                       "awesome-list",
@@ -2229,11 +2229,11 @@
                 "id": 274495425,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T20:44:17Z",
-                "open_issues": 182,
+                "last_commit": "2026-11-28T12:08:55Z",
+                "open_issues": 185,
                 "owner": "remotion-dev",
                 "repo": "remotion",
-                "stars": 76240,
+                "stars": 76443,
                 "topics": [
                   "javascript",
                   "react",
@@ -2410,7 +2410,7 @@
                 "open_issues": 321,
                 "owner": "Pikaday",
                 "repo": "Pikaday",
-                "stars": 8061,
+                "stars": 8060,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:20.685Z"
@@ -2466,7 +2466,7 @@
                 "open_issues": 3,
                 "owner": "cruip",
                 "repo": "tailwind-dashboard-template",
-                "stars": 2856,
+                "stars": 2855,
                 "topics": [
                   "admin-dashboard",
                   "analytics-dashboard",
@@ -2758,7 +2758,7 @@
                     "open_issues": 51,
                     "owner": "woltapp",
                     "repo": "blurhash",
-                    "stars": 17088,
+                    "stars": 17087,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -2786,7 +2786,7 @@
                     "open_issues": 42,
                     "owner": "SVG-Edit",
                     "repo": "svgedit",
-                    "stars": 7905,
+                    "stars": 7907,
                     "topics": [
                       "javascript",
                       "svg",
@@ -2825,7 +2825,7 @@
             "open_issues": 37,
             "owner": "mojs",
             "repo": "mojs",
-            "stars": 18952,
+            "stars": 18954,
             "topics": [
               "animation",
               "burst",
@@ -2894,7 +2894,7 @@
             "open_issues": 59,
             "owner": "aholachek",
             "repo": "react-flip-toolkit",
-            "stars": 4184,
+            "stars": 4185,
             "topics": [
               "animation-library",
               "flip-animations",
@@ -3037,7 +3037,7 @@
                 "open_issues": 44,
                 "owner": "shuding",
                 "repo": "cobe",
-                "stars": 6086,
+                "stars": 6089,
                 "topics": [
                   "globe",
                   "webgl"
@@ -3057,8 +3057,8 @@
                 "id": 171664300,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-26T23:33:16Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-29T08:39:41Z",
+                "open_issues": 15,
                 "owner": "makepad",
                 "repo": "makepad",
                 "stars": 7625,
@@ -3132,10 +3132,10 @@
                         "language": null,
                         "license": "MIT",
                         "last_commit": "2026-09-14T07:19:57Z",
-                        "open_issues": 285,
+                        "open_issues": 291,
                         "owner": "public-api-lists",
                         "repo": "public-api-lists",
-                        "stars": 16483,
+                        "stars": 16487,
                         "topics": [
                           "api",
                           "api-list",
@@ -3169,11 +3169,11 @@
                     "id": 54346799,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T19:07:13Z",
-                    "open_issues": 3051,
+                    "last_commit": "2026-11-29T05:16:42Z",
+                    "open_issues": 3043,
                     "owner": "public-apis",
                     "repo": "public-apis",
-                    "stars": 501868,
+                    "stars": 501992,
                     "topics": [
                       "api",
                       "apis",
@@ -3208,7 +3208,7 @@
                     "open_issues": 8,
                     "owner": "Rolstenhouse",
                     "repo": "unofficial-apis",
-                    "stars": 2755,
+                    "stars": 2754,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -3267,11 +3267,11 @@
                     "id": 26898879,
                     "language": null,
                     "license": "MIT",
-                    "last_commit": "2026-11-27T19:03:31Z",
-                    "open_issues": 171,
+                    "last_commit": "2026-11-28T17:38:19Z",
+                    "open_issues": 172,
                     "owner": "awesomedata",
                     "repo": "awesome-public-datasets",
-                    "stars": 80545,
+                    "stars": 80548,
                     "topics": [
                       "aaron-swartz",
                       "awesome-public-datasets",
@@ -3304,7 +3304,7 @@
                     "open_issues": 8,
                     "owner": "lerocha",
                     "repo": "chinook-database",
-                    "stars": 2649,
+                    "stars": 2651,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:48:20.685Z"
@@ -3367,7 +3367,7 @@
                     "open_issues": 9,
                     "owner": "garythung",
                     "repo": "trashnet",
-                    "stars": 737,
+                    "stars": 738,
                     "topics": [
                       "convolutional-neural-networks",
                       "dataset",
@@ -3405,7 +3405,7 @@
                 "open_issues": 5,
                 "owner": "bradtraversy",
                 "repo": "design-resources-for-developers",
-                "stars": 67482,
+                "stars": 67492,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:20.685Z"
@@ -3423,10 +3423,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2024-07-28T19:57:31Z",
-                "open_issues": 269,
+                "open_issues": 270,
                 "owner": "goabstract",
                 "repo": "Awesome-Design-Tools",
-                "stars": 42054,
+                "stars": 42061,
                 "topics": [
                   "animations",
                   "awesome",
@@ -3456,7 +3456,7 @@
                 "open_issues": 149,
                 "owner": "neutraltone",
                 "repo": "awesome-stock-resources",
-                "stars": 14890,
+                "stars": 14893,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3589,7 +3589,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:55:44.298Z",
+    "last_updated": "2026-11-29T08:49:05.574Z",
     "original_repository_info": {
       "archived": true,
       "description": "Archived — Spark Joy now lives on Forge.",
@@ -3601,7 +3601,7 @@
       "open_issues": 21,
       "owner": "swyxio",
       "repo": "spark-joy",
-      "stars": 9776,
+      "stars": 9774,
       "topics": [
         "awesome-list",
         "css",
